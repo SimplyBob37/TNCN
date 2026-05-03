@@ -1,0 +1,532 @@
+newmtl Meshpart37Mtl
+Material Color
+Ka 0.585973 0.585973 0.585973
+Kd 0.585973 0.585973 0.585973
+Ks 0.0505545 0.0505545 0.0505545 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart1Mtl
+Material Color
+Ka 0.0780566 0.0780566 0.0780566
+Kd 0.0780566 0.0780566 0.0780566
+Ks 0.00673429 0.00673429 0.00673429 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart2Mtl
+Material Color
+Ka 0.585973 0.0780566 0.0780566
+Kd 0.585973 0.0780566 0.0780566
+Ks 0.0505545 0.00673429 0.00673429 
+
+d 1
+
+Ns 255
+
+map_Ns Meshpart2_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart3Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart3_diff.png
+map_Kd Meshpart3_diff.png
+map_d Meshpart3_diff.png
+
+map_Bump Meshpart3_nmap.png
+
+map_Ns Meshpart3_spec.png
+
+rbx_doublesided 1
+
+rbx_alphamode overlay
+
+newmtl Meshpart16Mtl
+Material Color
+Ka 0.0169881 0.0169881 0.0169881
+Kd 0.0169881 0.0169881 0.0169881
+Ks 0.00146564 0.00146564 0.00146564 
+
+d 1
+
+Ns 255
+
+map_Ns Meshpart2_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart9Mtl
+Material Color
+Ka 0 0 0
+Kd 0 0 0
+Ks 0 0 0 
+
+d 1
+
+Ns 255
+
+map_Ns Meshpart8_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart31Mtl
+Material Color
+Ka 0.000804658 0.000804658 0.000804658
+Kd 0.000804658 0.000804658 0.000804658
+Ks 6.94215e-05 6.94215e-05 6.94215e-05 
+
+d 1
+
+Ns 255
+
+map_Ns Meshpart31_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart4Mtl
+Material Color
+Ka 0.000804658 0.000804658 0.000804658
+Kd 0.000804658 0.000804658 0.000804658
+Ks 6.94215e-05 6.94215e-05 6.94215e-05 
+
+d 1
+
+Ns 255
+
+map_Bump Meshpart4_nmap.png
+
+map_Ns Meshpart4_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart5Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart8Mtl
+Material Color
+Ka 0.311181 0.00902149 0.00902149
+Kd 0.311181 0.00902149 0.00902149
+Ks 0.0268469 0.000778325 0.000778325 
+
+d 1
+
+Ns 255
+
+map_Ns Meshpart8_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart17Mtl
+Material Color
+Ka 0.0780566 0.0780566 0.0780566
+Kd 0.0780566 0.0780566 0.0780566
+Ks 0.00673429 0.00673429 0.00673429 
+
+d 1
+
+Ns 255
+
+map_Bump Meshpart17_nmap.png
+
+map_Ns Meshpart17_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart24Mtl
+Material Color
+Ka 0.311181 0.311181 0.311181
+Kd 0.311181 0.311181 0.311181
+Ks 0.0268469 0.0268469 0.0268469 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart22Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.010762 0.00982847 0.0105243 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart23Mtl
+Material Color
+Ka 0.000804658 0.000804658 0.000804658
+Kd 0.000804658 0.000804658 0.000804658
+Ks 6.94215e-05 6.94215e-05 6.94215e-05 
+
+d 1
+
+Ns 255
+
+map_Bump Meshpart4_nmap.png
+
+map_Ns Meshpart4_spec.png
+
+rbx_doublesided 1
+
+rbx_alphamode overlay
+
+newmtl RightHand11Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka RightHand11_diff.png
+map_Kd RightHand11_diff.png
+map_d RightHand11_diff.png
+
+map_Bump Meshpart3_nmap.png
+
+map_Ns Meshpart3_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart34Mtl
+Material Color
+Ka 0.000804658 0.000804658 0.000804658
+Kd 0.000804658 0.000804658 0.000804658
+Ks 6.94215e-05 6.94215e-05 6.94215e-05 
+
+d 1
+
+Ns 255
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart39Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart39_diff.png
+map_Kd Meshpart39_diff.png
+map_d Meshpart39_diff.png
+
+map_Bump Meshpart3_nmap.png
+
+map_Ns Meshpart3_spec.png
+
+rbx_doublesided 1
+
+rbx_alphamode overlay
+
+newmtl Meshpart105Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.000375198 0.000375198 0.000375198 
+
+d 1
+
+Ns 0
+
+map_Ka Meshpart97_diff.png
+map_Kd Meshpart97_diff.png
+map_d Meshpart97_diff.png
+
+map_Bump Meshpart97_nmap.png
+
+map_Ns Meshpart97_spec.png
+
+rbx_doublesided 1
+
+newmtl Meshpart90Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.0848385 0.0848385 0.0848385 
+
+d 1
+
+Ns 0
+
+rbx_doublesided 1
+
+newmtl Sickle1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka Sickle1_diff.png
+map_Kd Sickle1_diff.png
+map_d Sickle1_diff.png
+
+map_Bump Sickle1_nmap.png
+
+map_Ns Sickle1_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart64Mtl
+Material Color
+Ka 0.000804658 0.000804658 0.000804658
+Kd 0.000804658 0.000804658 0.000804658
+Ks 6.94215e-05 6.94215e-05 6.94215e-05 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart106Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart106_diff.png
+map_Kd Meshpart106_diff.png
+map_d Meshpart106_diff.png
+
+map_Bump Meshpart3_nmap.png
+
+map_Ns Meshpart3_spec.png
+
+rbx_doublesided 1
+
+rbx_alphamode overlay
+
+newmtl Meshpart92Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart3_diff.png
+map_Kd Meshpart3_diff.png
+map_d Meshpart3_diff.png
+
+map_Bump Meshpart3_nmap.png
+
+map_Ns Meshpart3_spec.png
+
+rbx_alphamode overlay
+
+newmtl Meshpart91Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 1 1 1 
+
+d 1
+
+Ns 0
+
+map_Ka Meshpart91_diff.png
+map_Kd Meshpart91_diff.png
+map_d Meshpart91_diff.png
+
+rbx_doublesided 1
+
+newmtl Meshpart88Mtl
+Material Color
+Ka 0 0 0
+Kd 0 0 0
+Ks 0 0 0 
+
+d 1
+
+Ns 255
+
+map_Bump Meshpart3_nmap.png
+
+map_Ns Meshpart3_spec.png
+
+rbx_doublesided 1
+
+rbx_alphamode overlay
+
+newmtl Meshpart95Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.124741 0.113921 0.121986 
+
+d 1
+
+Ns 0
+
+map_Ka Meshpart95_diff.png
+map_Kd Meshpart95_diff.png
+map_d Meshpart95_diff.png
+
+map_Bump Meshpart95_nmap.png
+
+map_Ns Meshpart95_spec.png
+
+rbx_doublesided 1
+
+newmtl Meshpart97Mtl
+Material Color
+Ka 0.212044 0.139022 0.0461488
+Kd 0.212044 0.139022 0.0461488
+Ks 0.0307672 0.0201719 0.00669611 
+
+d 1
+
+Ns 0
+
+map_Ka Meshpart97_diff.png
+map_Kd Meshpart97_diff.png
+map_d Meshpart97_diff.png
+
+map_Bump Meshpart97_nmap.png
+
+map_Ns Meshpart97_spec.png
+
+rbx_doublesided 1
+
+newmtl Meshpart108Mtl
+Material Color
+Ka 0.311181 0.311181 0.311181
+Kd 0.311181 0.311181 0.311181
+Ks 0.0268469 0.0268469 0.0268469 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+rbx_doublesided 1
+
+rbx_alphamode overlay
+
+newmtl Meshpart111Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart111_diff.png
+map_Kd Meshpart111_diff.png
+map_d Meshpart111_diff.png
+
+map_Bump Meshpart3_nmap.png
+
+map_Ns Meshpart3_spec.png
+
+rbx_doublesided 1
+
+rbx_alphamode overlay
+
